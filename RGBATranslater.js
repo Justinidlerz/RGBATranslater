@@ -1,6 +1,6 @@
 /**
  * RGBATranslate
- * @author idler(zqc.sunny@aliyun.com)
+ * @author idler
  * 
  * To translate rgba to 16 binary model;
  * 
